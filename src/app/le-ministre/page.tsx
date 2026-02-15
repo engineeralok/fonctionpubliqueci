@@ -19,7 +19,7 @@ const minister: Minister = {
   name: "Anne Désirée Ouloto",
   title: "Ministre d'État de la Fonction publique et de la Modernisation de l'Administration",
   period: "En fonction",
-  image: "/images/minister.jpeg",
+  image: "/images/FDF3D165-D02E-4A6B-9463-C761BD2C21D9.jpeg",
   biography: [
     "Anne Désirée Ouloto, née le 20 avril 1966 à Abidjan, est une personnalité politique majeure de la Côte d'Ivoire et une figure influente du parti au pouvoir, le RHDP. Issue d'une famille disciplinée où son père était officier supérieur de l'armée et sa mère institutrice, elle grandit dans un environnement marqué par le respect, la rigueur et le sens du service public. Elle effectue sa scolarité primaire à l'institution Notre-Dame du Plateau puis poursuit ses études secondaires à Bouaké, où elle obtient un baccalauréat littéraire en 1985. Elle s'inscrit ensuite à la Faculté de droit de l'Université Félix-Houphouët-Boigny, qu'elle quittera en pleine crise universitaire des années 1990, avant de compléter sa formation par des études en management et en gestion.",
     "Avant de s'engager dans la haute administration et la politique, Anne Ouloto commence sa carrière comme enseignante aux « Institutions Notre Dame du Plateau », où elle exerce jusqu'en 1994. Elle rejoint par la suite l'Autorité Nationale de Régulation du Secteur de l'Électricité (ANARE) en 2000, d'abord comme assistante juridique puis comme assistante du conseil d'administration, fonction qu'elle occupe jusqu'en 2005. Son sérieux et ses compétences lui ouvrent les portes du ministère de l'Enseignement supérieur en 2006, où elle devient chargée d'études puis chef de cabinet, notamment sur les questions liées au genre et à la modernisation de l'environnement universitaire.",
